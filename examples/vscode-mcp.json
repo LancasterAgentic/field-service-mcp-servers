@@ -1,0 +1,20 @@
+{
+  "servers": {
+    "universalmcp": {
+      "type": "http",
+      "url": "https://api.universalmcp.app/mcp"
+    },
+    "servicetitan": {
+      "type": "http",
+      "url": "https://api.universalmcp.app/mcp/servicetitan"
+    },
+    "jobber": {
+      "type": "http",
+      "url": "https://api.universalmcp.app/mcp/jobber"
+    },
+    "housecall-pro": {
+      "type": "http",
+      "url": "https://api.universalmcp.app/mcp/housecall-pro"
+    }
+  }
+}

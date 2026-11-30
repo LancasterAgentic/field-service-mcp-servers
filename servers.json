@@ -1,0 +1,350 @@
+{
+  "hub": {
+    "name": "UniversalMCP",
+    "website": "https://universalmcp.app",
+    "directory": "https://universalmcp.app/directory/",
+    "mcpUrl": "https://api.universalmcp.app/mcp",
+    "transport": "streamable-http",
+    "auth": "oauth2.1-dynamic-discovery",
+    "pricing": "100% free for everyone",
+    "operator": "Lancaster Agentic LLC",
+    "contact": "ops@universalmcp.app"
+  },
+  "vertical": "field-service-mcp-servers",
+  "count": 37,
+  "servers": [
+    {
+      "slug": "servicetitan",
+      "name": "ServiceTitan",
+      "category": "Field Service",
+      "integrationMode": "rest",
+      "mcpUrl": "https://api.universalmcp.app/mcp/servicetitan",
+      "oauthMetadataUrl": "https://api.universalmcp.app/.well-known/oauth-protected-resource/mcp/servicetitan",
+      "guideUrl": "https://universalmcp.app/mcp/servicetitan"
+    },
+    {
+      "slug": "jobber",
+      "name": "Jobber",
+      "category": "Field Service",
+      "integrationMode": "rest",
+      "mcpUrl": "https://api.universalmcp.app/mcp/jobber",
+      "oauthMetadataUrl": "https://api.universalmcp.app/.well-known/oauth-protected-resource/mcp/jobber",
+      "guideUrl": "https://universalmcp.app/mcp/jobber"
+    },
+    {
+      "slug": "housecall-pro",
+      "name": "Housecall Pro",
+      "category": "Field Service",
+      "integrationMode": "rest",
+      "mcpUrl": "https://api.universalmcp.app/mcp/housecall-pro",
+      "oauthMetadataUrl": "https://api.universalmcp.app/.well-known/oauth-protected-resource/mcp/housecall-pro",
+      "guideUrl": "https://universalmcp.app/mcp/housecall-pro"
+    },
+    {
+      "slug": "maintainx",
+      "name": "MaintainX",
+      "category": "Manufacturing & Supply Chain",
+      "integrationMode": "rest",
+      "mcpUrl": "https://api.universalmcp.app/mcp/maintainx",
+      "oauthMetadataUrl": "https://api.universalmcp.app/.well-known/oauth-protected-resource/mcp/maintainx",
+      "guideUrl": "https://universalmcp.app/mcp/maintainx"
+    },
+    {
+      "slug": "simpro",
+      "name": "Simpro",
+      "category": "Field Service & Trades",
+      "integrationMode": "byo",
+      "mcpUrl": "https://api.universalmcp.app/mcp/simpro",
+      "oauthMetadataUrl": "https://api.universalmcp.app/.well-known/oauth-protected-resource/mcp/simpro",
+      "guideUrl": "https://universalmcp.app/mcp/simpro"
+    },
+    {
+      "slug": "upkeep",
+      "name": "UpKeep",
+      "category": "Construction & Real Estate",
+      "integrationMode": "byo",
+      "mcpUrl": "https://api.universalmcp.app/mcp/upkeep",
+      "oauthMetadataUrl": "https://api.universalmcp.app/.well-known/oauth-protected-resource/mcp/upkeep",
+      "guideUrl": "https://universalmcp.app/mcp/upkeep"
+    },
+    {
+      "slug": "limble-cmms",
+      "name": "Limble CMMS",
+      "category": "Construction & Real Estate",
+      "integrationMode": "byo",
+      "mcpUrl": "https://api.universalmcp.app/mcp/limble-cmms",
+      "oauthMetadataUrl": "https://api.universalmcp.app/.well-known/oauth-protected-resource/mcp/limble-cmms",
+      "guideUrl": "https://universalmcp.app/mcp/limble-cmms"
+    },
+    {
+      "slug": "workiz",
+      "name": "Workiz",
+      "category": "Field Service & Trades",
+      "integrationMode": "rest",
+      "mcpUrl": "https://api.universalmcp.app/mcp/workiz",
+      "oauthMetadataUrl": "https://api.universalmcp.app/.well-known/oauth-protected-resource/mcp/workiz",
+      "guideUrl": "https://universalmcp.app/mcp/workiz"
+    },
+    {
+      "slug": "service-fusion",
+      "name": "Service Fusion",
+      "category": "Field Service & Trades",
+      "integrationMode": "rest",
+      "mcpUrl": "https://api.universalmcp.app/mcp/service-fusion",
+      "oauthMetadataUrl": "https://api.universalmcp.app/.well-known/oauth-protected-resource/mcp/service-fusion",
+      "guideUrl": "https://universalmcp.app/mcp/service-fusion"
+    },
+    {
+      "slug": "servicem8",
+      "name": "ServiceM8",
+      "category": "Field Service & Trades",
+      "integrationMode": "rest",
+      "mcpUrl": "https://api.universalmcp.app/mcp/servicem8",
+      "oauthMetadataUrl": "https://api.universalmcp.app/.well-known/oauth-protected-resource/mcp/servicem8",
+      "guideUrl": "https://universalmcp.app/mcp/servicem8"
+    },
+    {
+      "slug": "tradify",
+      "name": "Tradify",
+      "category": "ERP & Accounting",
+      "integrationMode": "rest",
+      "mcpUrl": "https://api.universalmcp.app/mcp/tradify",
+      "oauthMetadataUrl": "https://api.universalmcp.app/.well-known/oauth-protected-resource/mcp/tradify",
+      "guideUrl": "https://universalmcp.app/mcp/tradify"
+    },
+    {
+      "slug": "fergus",
+      "name": "Fergus",
+      "category": "ERP & Accounting",
+      "integrationMode": "rest",
+      "mcpUrl": "https://api.universalmcp.app/mcp/fergus",
+      "oauthMetadataUrl": "https://api.universalmcp.app/.well-known/oauth-protected-resource/mcp/fergus",
+      "guideUrl": "https://universalmcp.app/mcp/fergus"
+    },
+    {
+      "slug": "buildops",
+      "name": "BuildOps",
+      "category": "ERP & Accounting",
+      "integrationMode": "byo",
+      "mcpUrl": "https://api.universalmcp.app/mcp/buildops",
+      "oauthMetadataUrl": "https://api.universalmcp.app/.well-known/oauth-protected-resource/mcp/buildops",
+      "guideUrl": "https://universalmcp.app/mcp/buildops"
+    },
+    {
+      "slug": "fiix",
+      "name": "Fiix",
+      "category": "Construction & Real Estate",
+      "integrationMode": "byo",
+      "mcpUrl": "https://api.universalmcp.app/mcp/fiix",
+      "oauthMetadataUrl": "https://api.universalmcp.app/.well-known/oauth-protected-resource/mcp/fiix",
+      "guideUrl": "https://universalmcp.app/mcp/fiix"
+    },
+    {
+      "slug": "emaint-fluke-reliability",
+      "name": "eMaint (Fluke Reliability)",
+      "category": "Manufacturing & Supply Chain",
+      "integrationMode": "byo",
+      "mcpUrl": "https://api.universalmcp.app/mcp/emaint-fluke-reliability",
+      "oauthMetadataUrl": "https://api.universalmcp.app/.well-known/oauth-protected-resource/mcp/emaint-fluke-reliability",
+      "guideUrl": "https://universalmcp.app/mcp/emaint-fluke-reliability"
+    },
+    {
+      "slug": "fracttal",
+      "name": "Fracttal",
+      "category": "Construction & Real Estate",
+      "integrationMode": "rest",
+      "mcpUrl": "https://api.universalmcp.app/mcp/fracttal",
+      "oauthMetadataUrl": "https://api.universalmcp.app/.well-known/oauth-protected-resource/mcp/fracttal",
+      "guideUrl": "https://universalmcp.app/mcp/fracttal"
+    },
+    {
+      "slug": "joblogic",
+      "name": "Joblogic",
+      "category": "Field Service & Trades",
+      "integrationMode": "rest",
+      "mcpUrl": "https://api.universalmcp.app/mcp/joblogic",
+      "oauthMetadataUrl": "https://api.universalmcp.app/.well-known/oauth-protected-resource/mcp/joblogic",
+      "guideUrl": "https://universalmcp.app/mcp/joblogic"
+    },
+    {
+      "slug": "serviceworks",
+      "name": "ServiceWorks",
+      "category": "Field Service & Trades",
+      "integrationMode": "rest",
+      "mcpUrl": "https://api.universalmcp.app/mcp/serviceworks",
+      "oauthMetadataUrl": "https://api.universalmcp.app/.well-known/oauth-protected-resource/mcp/serviceworks",
+      "guideUrl": "https://universalmcp.app/mcp/serviceworks"
+    },
+    {
+      "slug": "samsara",
+      "name": "Samsara",
+      "category": "Auto / Equipment / DMS",
+      "integrationMode": "rest",
+      "mcpUrl": "https://api.universalmcp.app/mcp/samsara",
+      "oauthMetadataUrl": "https://api.universalmcp.app/.well-known/oauth-protected-resource/mcp/samsara",
+      "guideUrl": "https://universalmcp.app/mcp/samsara"
+    },
+    {
+      "slug": "motive",
+      "name": "Motive",
+      "category": "Logistics / TMS / WMS",
+      "integrationMode": "rest",
+      "mcpUrl": "https://api.universalmcp.app/mcp/motive",
+      "oauthMetadataUrl": "https://api.universalmcp.app/.well-known/oauth-protected-resource/mcp/motive",
+      "guideUrl": "https://universalmcp.app/mcp/motive"
+    },
+    {
+      "slug": "mygeotab",
+      "name": "MyGeotab",
+      "category": "Logistics / TMS / WMS",
+      "integrationMode": "rest",
+      "mcpUrl": "https://api.universalmcp.app/mcp/mygeotab",
+      "oauthMetadataUrl": "https://api.universalmcp.app/.well-known/oauth-protected-resource/mcp/mygeotab",
+      "guideUrl": "https://universalmcp.app/mcp/mygeotab"
+    },
+    {
+      "slug": "verizon-connect-reveal",
+      "name": "Verizon Connect Reveal",
+      "category": "Logistics & Fleet",
+      "integrationMode": "byo",
+      "mcpUrl": "https://api.universalmcp.app/mcp/verizon-connect-reveal",
+      "oauthMetadataUrl": "https://api.universalmcp.app/.well-known/oauth-protected-resource/mcp/verizon-connect-reveal",
+      "guideUrl": "https://universalmcp.app/mcp/verizon-connect-reveal"
+    },
+    {
+      "slug": "onfleet",
+      "name": "Onfleet",
+      "category": "Logistics / TMS / WMS",
+      "integrationMode": "byo",
+      "mcpUrl": "https://api.universalmcp.app/mcp/onfleet",
+      "oauthMetadataUrl": "https://api.universalmcp.app/.well-known/oauth-protected-resource/mcp/onfleet",
+      "guideUrl": "https://universalmcp.app/mcp/onfleet"
+    },
+    {
+      "slug": "routific",
+      "name": "Routific",
+      "category": "E-Commerce & Retail",
+      "integrationMode": "rest",
+      "mcpUrl": "https://api.universalmcp.app/mcp/routific",
+      "oauthMetadataUrl": "https://api.universalmcp.app/.well-known/oauth-protected-resource/mcp/routific",
+      "guideUrl": "https://universalmcp.app/mcp/routific"
+    },
+    {
+      "slug": "optimoroute",
+      "name": "OptimoRoute",
+      "category": "Field Service & Trades",
+      "integrationMode": "rest",
+      "mcpUrl": "https://api.universalmcp.app/mcp/optimoroute",
+      "oauthMetadataUrl": "https://api.universalmcp.app/.well-known/oauth-protected-resource/mcp/optimoroute",
+      "guideUrl": "https://universalmcp.app/mcp/optimoroute"
+    },
+    {
+      "slug": "procore",
+      "name": "Procore",
+      "category": "Construction",
+      "integrationMode": "rest",
+      "mcpUrl": "https://api.universalmcp.app/mcp/procore",
+      "oauthMetadataUrl": "https://api.universalmcp.app/.well-known/oauth-protected-resource/mcp/procore",
+      "guideUrl": "https://universalmcp.app/mcp/procore"
+    },
+    {
+      "slug": "buildertrend",
+      "name": "Buildertrend",
+      "category": "Construction",
+      "integrationMode": "byo",
+      "mcpUrl": "https://api.universalmcp.app/mcp/buildertrend",
+      "oauthMetadataUrl": "https://api.universalmcp.app/.well-known/oauth-protected-resource/mcp/buildertrend",
+      "guideUrl": "https://universalmcp.app/mcp/buildertrend"
+    },
+    {
+      "slug": "coconstruct",
+      "name": "CoConstruct",
+      "category": "Construction & Real Estate",
+      "integrationMode": "rest",
+      "mcpUrl": "https://api.universalmcp.app/mcp/coconstruct",
+      "oauthMetadataUrl": "https://api.universalmcp.app/.well-known/oauth-protected-resource/mcp/coconstruct",
+      "guideUrl": "https://universalmcp.app/mcp/coconstruct"
+    },
+    {
+      "slug": "jobtread",
+      "name": "JobTread",
+      "category": "Construction",
+      "integrationMode": "rest",
+      "mcpUrl": "https://api.universalmcp.app/mcp/jobtread",
+      "oauthMetadataUrl": "https://api.universalmcp.app/.well-known/oauth-protected-resource/mcp/jobtread",
+      "guideUrl": "https://universalmcp.app/mcp/jobtread"
+    },
+    {
+      "slug": "knowify",
+      "name": "Knowify",
+      "category": "Construction",
+      "integrationMode": "rest",
+      "mcpUrl": "https://api.universalmcp.app/mcp/knowify",
+      "oauthMetadataUrl": "https://api.universalmcp.app/.well-known/oauth-protected-resource/mcp/knowify",
+      "guideUrl": "https://universalmcp.app/mcp/knowify"
+    },
+    {
+      "slug": "acculynx",
+      "name": "AccuLynx",
+      "category": "Field Service & Trades",
+      "integrationMode": "rest",
+      "mcpUrl": "https://api.universalmcp.app/mcp/acculynx",
+      "oauthMetadataUrl": "https://api.universalmcp.app/.well-known/oauth-protected-resource/mcp/acculynx",
+      "guideUrl": "https://universalmcp.app/mcp/acculynx"
+    },
+    {
+      "slug": "jobnimbus",
+      "name": "JobNimbus",
+      "category": "Field Service & Trades",
+      "integrationMode": "rest",
+      "mcpUrl": "https://api.universalmcp.app/mcp/jobnimbus",
+      "oauthMetadataUrl": "https://api.universalmcp.app/.well-known/oauth-protected-resource/mcp/jobnimbus",
+      "guideUrl": "https://universalmcp.app/mcp/jobnimbus"
+    },
+    {
+      "slug": "kickserv",
+      "name": "Kickserv",
+      "category": "Field Service & Trades",
+      "integrationMode": "byo",
+      "mcpUrl": "https://api.universalmcp.app/mcp/kickserv",
+      "oauthMetadataUrl": "https://api.universalmcp.app/.well-known/oauth-protected-resource/mcp/kickserv",
+      "guideUrl": "https://universalmcp.app/mcp/kickserv"
+    },
+    {
+      "slug": "gorilladesk",
+      "name": "GorillaDesk",
+      "category": "Field Service & Trades",
+      "integrationMode": "rest",
+      "mcpUrl": "https://api.universalmcp.app/mcp/gorilladesk",
+      "oauthMetadataUrl": "https://api.universalmcp.app/.well-known/oauth-protected-resource/mcp/gorilladesk",
+      "guideUrl": "https://universalmcp.app/mcp/gorilladesk"
+    },
+    {
+      "slug": "fieldroutes",
+      "name": "FieldRoutes",
+      "category": "Field Service & Trades",
+      "integrationMode": "rest",
+      "mcpUrl": "https://api.universalmcp.app/mcp/fieldroutes",
+      "oauthMetadataUrl": "https://api.universalmcp.app/.well-known/oauth-protected-resource/mcp/fieldroutes",
+      "guideUrl": "https://universalmcp.app/mcp/fieldroutes"
+    },
+    {
+      "slug": "aspire-software",
+      "name": "Aspire Software",
+      "category": "Field Service & Trades",
+      "integrationMode": "byo",
+      "mcpUrl": "https://api.universalmcp.app/mcp/aspire-software",
+      "oauthMetadataUrl": "https://api.universalmcp.app/.well-known/oauth-protected-resource/mcp/aspire-software",
+      "guideUrl": "https://universalmcp.app/mcp/aspire-software"
+    },
+    {
+      "slug": "current-rms",
+      "name": "Current Rms",
+      "category": "Automotive & Equipment",
+      "integrationMode": "rest",
+      "mcpUrl": "https://api.universalmcp.app/mcp/current-rms",
+      "oauthMetadataUrl": "https://api.universalmcp.app/.well-known/oauth-protected-resource/mcp/current-rms",
+      "guideUrl": "https://universalmcp.app/mcp/current-rms"
+    }
+  ]
+}

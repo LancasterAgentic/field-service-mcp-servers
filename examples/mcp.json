@@ -6,11 +6,11 @@
     "servicetitan": {
       "url": "https://api.universalmcp.app/mcp/servicetitan"
     },
+    "procore": {
+      "url": "https://api.universalmcp.app/mcp/procore"
+    },
     "jobber": {
       "url": "https://api.universalmcp.app/mcp/jobber"
-    },
-    "housecall-pro": {
-      "url": "https://api.universalmcp.app/mcp/housecall-pro"
     }
   }
 }

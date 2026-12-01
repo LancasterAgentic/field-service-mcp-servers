@@ -8,13 +8,13 @@
       "type": "http",
       "url": "https://api.universalmcp.app/mcp/servicetitan"
     },
+    "procore": {
+      "type": "http",
+      "url": "https://api.universalmcp.app/mcp/procore"
+    },
     "jobber": {
       "type": "http",
       "url": "https://api.universalmcp.app/mcp/jobber"
-    },
-    "housecall-pro": {
-      "type": "http",
-      "url": "https://api.universalmcp.app/mcp/housecall-pro"
     }
   }
 }

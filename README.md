@@ -18,6 +18,27 @@ Powered by **[Universal MCP](https://universalmcp.app)** (full catalog: **167,87
 
 ---
 
+<!-- START:BUSINESS_SUBCATEGORIES -->
+## Browse Field Service & Trades by Business Sub-Category (11 Niche Guides)
+
+Jump straight to curated sub-industry MCP guides with real-world buyer prompts, read-only safety guidance, copy-paste configs, and matching software tables — also mirrored as static HTML docs at [lancasteragentic.github.io/field-service/](https://lancasteragentic.github.io/field-service/) and live at [https://universalmcp.app/category/field-service-and-trades](https://universalmcp.app/category/field-service-and-trades):
+
+| Business Sub-Category Guide | Matching Tools | HTML Docs Mirror |
+|---|---:|---|
+| **[HVAC, Plumbing & Mechanical Contractors](https://github.com/LancasterAgentic/field-service-mcp-servers/blob/main/industries/hvac-plumbing-mcp-servers.md)** | 162 | [Docs Page](https://lancasteragentic.github.io/field-service/hvac-plumbing/) |
+| **[Roofing Contractors & Exterior Trades](https://github.com/LancasterAgentic/field-service-mcp-servers/blob/main/industries/roofing-contractors-mcp-servers.md)** | 133 | [Docs Page](https://lancasteragentic.github.io/field-service/roofing-contractors/) |
+| **[Electrical Contractors & Low-Voltage Trades](https://github.com/LancasterAgentic/field-service-mcp-servers/blob/main/industries/electrical-contractors-mcp-servers.md)** | 450 | [Docs Page](https://lancasteragentic.github.io/field-service/electrical-contractors/) |
+| **[Lawn Care, Landscaping & Snow Removal](https://github.com/LancasterAgentic/field-service-mcp-servers/blob/main/industries/lawn-landscaping-mcp-servers.md)** | 157 | [Docs Page](https://lancasteragentic.github.io/field-service/lawn-landscaping/) |
+| **[Pest Control & Termite Service](https://github.com/LancasterAgentic/field-service-mcp-servers/blob/main/industries/pest-control-mcp-servers.md)** | 28 | [Docs Page](https://lancasteragentic.github.io/field-service/pest-control/) |
+| **[Pool, Spa & Water Treatment Service](https://github.com/LancasterAgentic/field-service-mcp-servers/blob/main/industries/pool-spa-service-mcp-servers.md)** | 131 | [Docs Page](https://lancasteragentic.github.io/field-service/pool-spa-service/) |
+| **[Cleaning, Maid & Commercial Janitorial](https://github.com/LancasterAgentic/field-service-mcp-servers/blob/main/industries/cleaning-janitorial-mcp-servers.md)** | 214 | [Docs Page](https://lancasteragentic.github.io/field-service/cleaning-janitorial/) |
+| **[CMMS, Asset & Equipment Maintenance](https://github.com/LancasterAgentic/field-service-mcp-servers/blob/main/industries/cmms-equipment-maintenance-mcp-servers.md)** | 749 | [Docs Page](https://lancasteragentic.github.io/field-service/cmms-equipment-maintenance/) |
+| **[Auto Repair Shops, Tire & Collision](https://github.com/LancasterAgentic/field-service-mcp-servers/blob/main/industries/auto-repair-shops-mcp-servers.md)** | 204 | [Docs Page](https://lancasteragentic.github.io/field-service/auto-repair-shops/) |
+| **[Home Services, Handyman & Dispatch](https://github.com/LancasterAgentic/field-service-mcp-servers/blob/main/industries/home-services-dispatch-mcp-servers.md)** | 522 | [Docs Page](https://lancasteragentic.github.io/field-service/home-services-dispatch/) |
+| **[Solar, Battery & Clean Energy Installers](https://github.com/LancasterAgentic/field-service-mcp-servers/blob/main/industries/solar-energy-installers-mcp-servers.md)** | 379 | [Docs Page](https://lancasteragentic.github.io/field-service/solar-energy-installers/) |
+
+<!-- END:BUSINESS_SUBCATEGORIES -->
+
 ## Featured Field Service & Trades Software Integrations
 
 | Software | Category | Description | Connect |

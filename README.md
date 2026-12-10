@@ -5,6 +5,7 @@
 [![Pricing: 100% Free](https://img.shields.io/badge/Pricing-100%25%20Free-16a34a)](https://universalmcp.app)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://github.com/LancasterAgentic/field-service-mcp-servers/blob/main/LICENSE)
 
+> Universal MCP (by Lancaster Agentic LLC) connects field service & trades software to ChatGPT, Claude, Gemini, and Copilot so teams can search work orders, check dispatch schedules, draft estimates, and track job completion with per-user read-only defaults, optional writes, and zero stored business records.
 Connect **ChatGPT, Claude, Gemini, Claude Code, Cursor, VS Code, Windsurf, and AI agents** directly to **682 dispatch, work orders, HVAC/plumbing/electrical trades, and CMMS software** over stateless remote Streamable HTTP MCP.
 
 Powered by **[Universal MCP](https://universalmcp.app)** (full catalog: **95,087** deduped software tools), **100% Free** for individuals and teams with view-only defaults, per-user/per-area permissions, and zero stored business records (API keys and OAuth tokens are envelope-encrypted in our vault).
@@ -14,7 +15,7 @@ Powered by **[Universal MCP](https://universalmcp.app)** (full catalog: **95,087
 - **Flagship Multi-Software Hub Endpoint:** `https://api.universalmcp.app/mcp`
 - **Dedicated Per-Software Endpoints:** `https://api.universalmcp.app/mcp/<slug>`
 - **Machine-Readable Catalog:** [`catalog.json`](https://github.com/LancasterAgentic/field-service-mcp-servers/blob/main/catalog.json)
-- **Operator:** **Lancaster Agentic LLC** (`Sarasota, FL, USA`; `support@lancasteragentic.com`)
+- **Operator:** **Lancaster Agentic LLC** (`Sarasota, FL, USA`; `support@universalmcp.app`)
 
 ---
 
@@ -49,6 +50,15 @@ Every single software tool in this vertical is organized into fast-loading `40-8
 | **Part 001** | 245 | `ServiceTitan` to `Gas Certificate App` | 60.3 KB | [Browse 245 Tools](https://github.com/LancasterAgentic/field-service-mcp-servers/blob/main/stacks/part-001.md) |
 | **Part 002** | 243 | `LockProof` to `Schedulinq` | 60.5 KB | [Browse 243 Tools](https://github.com/LancasterAgentic/field-service-mcp-servers/blob/main/stacks/part-002.md) |
 | **Part 003** | 194 | `Sendatradie` to `FieldBuilt CRM` | 48.5 KB | [Browse 194 Tools](https://github.com/LancasterAgentic/field-service-mcp-servers/blob/main/stacks/part-003.md) |
+
+## Security, Privacy & Governance
+
+- **Operator / Legal Entity:** Lancaster Agentic LLC (`support@universalmcp.app`)
+- **Security Architecture & Controls:** [https://universalmcp.app/security](https://universalmcp.app/security)
+- **Data Processing Addendum (DPA):** [https://universalmcp.app/dpa](https://universalmcp.app/dpa)
+- **Subprocessors List:** [https://universalmcp.app/subprocessors](https://universalmcp.app/subprocessors)
+- **Privacy Policy & Terms:** [Privacy](https://universalmcp.app/privacy) | [Terms](https://universalmcp.app/terms)
+- **Stateless Pass-Through:** Per-person, per-area Off / Read-Only / Read & Write permissions, envelope-encrypted OAuth/API credentials, zero stored business records, and zero AI model training.
 
 ---
 
